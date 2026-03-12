@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_linux"
+        android:icon="@drawable/ic_linux"
+        android:title="@string/title_linux_commands" />
+    <item
+        android:id="@+id/navigation_records"
+        android:icon="@drawable/ic_records"
+        android:title="@string/title_user_records" />
+    <item
+        android:id="@+id/navigation_kali"
+        android:icon="@drawable/ic_kali"
+        android:title="@string/title_kali_tools" />
+</menu>

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"/c/Program Files/Android/jdk/jdk-8.0.302.8-hotspot/bin/java.exe\":)",
+      "Bash(\"/c/Program Files/JetBrains/IntelliJ IDEA Community Edition 2022.3.2/jbr/bin/java.exe\":*)",
+      "Bash(\"D:/Android-studio/AD-tool/platform-tools/adb.exe\" install:*)",
+      "Bash(\"D:/Android-studio/AD-tool/platform-tools/adb.exe\" uninstall:*)",
+      "Bash(\"/c/Program Files \\(x86\\)/Android/android-sdk/platform-tools/adb.exe\" install:*)"
+    ]
+  }
+}

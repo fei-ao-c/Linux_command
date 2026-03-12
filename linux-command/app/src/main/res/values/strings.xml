@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Linux&amp;Kali工具</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Linux&amp;Kali工具</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+
+    <!-- Linux Commands Page -->
+    <string name="title_linux_commands">Linux命令</string>
+    <string name="title_user_records">个人记录</string>
+    <string name="title_kali_tools">Kali安全工具</string>
+
+    <!-- User Records -->
+    <string name="add_record">添加记录</string>
+    <string name="edit_record">编辑记录</string>
+    <string name="delete_record">删除记录</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="title_hint">标题</string>
+    <string name="content_hint">内容</string>
+    <string name="no_records">暂无记录</string>
+    <string name="record_saved">记录已保存</string>
+    <string name="record_deleted">记录已删除</string>
+
+    <!-- Search -->
+    <string name="search_hint">搜索…</string>
+</resources>

@@ -1,0 +1,3 @@
+com.example.linuxkaliapp.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme
